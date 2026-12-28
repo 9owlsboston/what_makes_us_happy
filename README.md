@@ -74,7 +74,7 @@ Latest Version: 1.0.0
   - Tried added Add more interactive plots to the dashboard
 
 ## Acknowledgements
-- Many thanks to the awesome instructors and metors of SIADS521:
+- Many thanks to the awesome instructors and mentors of SIADS521:
   @Anthony Giove
   @Deepti Wilson
   @Erik Lang
